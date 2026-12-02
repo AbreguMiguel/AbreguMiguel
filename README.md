@@ -33,5 +33,5 @@ API REST en Spring Boot con MySQL e integración con Mercado Pago (sandbox).
 - [Ver Repositorio] (https://gitlab.com/poo2026-grupo10/poo2026-grupo10)
 
 ## Contacto
-- Telegram: Miguelangelok
+- Linkedin : https://www.linkedin.com/in/miguel-angel-abregu-0b9687283
 - Email: miguel_af_555@hotmail.com
